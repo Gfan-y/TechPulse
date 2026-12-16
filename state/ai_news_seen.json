@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ai_gh_rel:minimax-ai/openagentcore:v0.10.0": "2026-12-16T14:39:04.111449+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.2.0": "2026-12-15T06:52:06.453966+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.7.0": "2026-12-16T03:01:37.858946+00:00",
     "ai_gh_rel:moonshotai/kimi-code:kimi-code-desktop@1.7.1": "2026-12-16T03:01:37.858946+00:00",
@@ -36,6 +37,7 @@
     "ai_web:grok:https://x.ai/news/partnernetworkannouncement": "2026-12-12T12:53:00.787354+00:00",
     "ai_web:minimax:https://www.minimax.io/news/minimax-speech-28": "2026-12-12T12:53:00.787354+00:00",
     "ai_web:openai:https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T06:52:06.453966+00:00",
+    "ai_web:openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T14:39:04.111449+00:00",
     "ai_web:openai:https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16T03:01:37.858946+00:00",
     "ai_web:openai:https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T06:52:06.453966+00:00",
     "ai_web:openai:https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-12T12:53:00.787354+00:00",
@@ -53,6 +55,7 @@
     "ai_web:zhipu:https://docs.z.ai/release-notes/new-released": "2026-12-12T12:53:00.787354+00:00",
     "ai_x:_mohansolo:2132740550780686522": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:_mohansolo:2132978458607411581": "2026-12-16T03:01:37.858946+00:00",
+    "ai_x:_mohansolo:2133040332355125715": "2026-12-16T14:39:04.111449+00:00",
     "ai_x:alexalbert__:2131429731061146017": "2026-12-13T05:18:51.759080+00:00",
     "ai_x:alexalbert__:2132636504531046574": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:anthropicai:2131398848014888976": "2026-12-13T05:18:51.759080+00:00",
