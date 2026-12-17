@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ai_gh_rel:bytedance-seed/byteff2:v1.1.1": "2026-12-17T03:22:34.534390+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.10.0": "2026-12-16T14:39:04.111449+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.14.0": "2026-12-16T22:43:20.545123+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.2.0": "2026-12-15T06:52:06.453966+00:00",
@@ -9,6 +10,7 @@
     "ai_gh_rel:qwenlm/qwen-code:sdk-typescript-v0.1.52": "2026-12-13T20:07:07.749874+00:00",
     "ai_gh_rel:qwenlm/qwen-code:sdk-typescript-v0.1.53": "2026-12-15T06:52:06.453966+00:00",
     "ai_gh_rel:qwenlm/qwen-code:sdk-typescript-v0.1.55": "2026-12-16T03:01:37.858946+00:00",
+    "ai_gh_rel:qwenlm/qwen-code:sdk-typescript-v0.1.56": "2026-12-17T03:22:34.534390+00:00",
     "ai_web:claude:https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-16T03:01:37.858946+00:00",
     "ai_web:claude:https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T22:43:20.545123+00:00",
     "ai_web:claude:https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-16T03:01:37.858946+00:00",
@@ -72,6 +74,7 @@
     "ai_x:anthropicai:2132984863087059173": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:anthropicai:2132995845255803075": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:anthropicai:2133219165183918547": "2026-12-16T22:43:20.545123+00:00",
+    "ai_x:bcherny:2133385146942529738": "2026-12-17T03:22:34.534390+00:00",
     "ai_x:claudeai:2132534213522149429": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:claudeai:2132915468659052919": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:claudeai:2132933995763511721": "2026-12-16T03:01:37.858946+00:00",
