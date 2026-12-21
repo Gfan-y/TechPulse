@@ -1,6 +1,7 @@
 {
   "seen": {
     "ai_gh_rel:bytedance-seed/byteff2:v1.1.1": "2026-12-17T03:22:34.534390+00:00",
+    "ai_gh_rel:bytedance-seed/felis:v0.3.0": "2026-12-21T09:21:03.594446+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.10.0": "2026-12-16T14:39:04.111449+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.14.0": "2026-12-16T22:43:20.545123+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.16.0": "2026-12-17T10:14:20.877853+00:00",
@@ -14,6 +15,7 @@
     "ai_gh_rel:minimax-ai/openagentcore:v0.24.0": "2026-12-19T02:23:07.294761+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.25.0": "2026-12-19T08:17:49.381593+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.26.0": "2026-12-19T22:21:57.041979+00:00",
+    "ai_gh_rel:minimax-ai/openagentcore:v0.27.0": "2026-12-21T09:21:03.594446+00:00",
     "ai_gh_rel:minimax-ai/openagentcore:v0.7.0": "2026-12-16T03:01:37.858946+00:00",
     "ai_gh_rel:moonshotai/kimi-code:kimi-code-desktop@1.7.1": "2026-12-16T03:01:37.858946+00:00",
     "ai_gh_rel:qwenlm/qwen-code:sdk-typescript-v0.1.51": "2026-12-12T12:53:00.787354+00:00",
@@ -126,6 +128,7 @@
     "ai_x:geminiapp:2133623342573949182": "2026-12-17T21:24:02.981524+00:00",
     "ai_x:geminiapp:2133964488571547738": "2026-12-18T19:05:05.546789+00:00",
     "ai_x:geminiapp:2134103938714804496": "2026-12-20T22:36:17.937224+00:00",
+    "ai_x:geminiapp:2134855153945903390": "2026-12-21T09:21:03.594446+00:00",
     "ai_x:googledeepmind:2131403865073274908": "2026-12-13T05:18:51.759080+00:00",
     "ai_x:googledeepmind:2132898781733761348": "2026-12-16T03:01:37.858946+00:00",
     "ai_x:googledeepmind:2133231054593167371": "2026-12-16T22:43:20.545123+00:00",
