@@ -108,6 +108,7 @@
     "ai_web:openai:https://openai.com/index/openai-safety-cases-update": "2026-12-22T22:14:22.260707+00:00",
     "ai_web:openai:https://openai.com/index/opening-an-openai-office-in-canada": "2026-12-22T17:00:35.550430+00:00",
     "ai_web:openai:https://openai.com/index/preserving-human-understanding": "2026-12-15T06:52:06.453966+00:00",
+    "ai_web:openai:https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T03:32:09.084509+00:00",
     "ai_web:openai:https://openai.com/index/the-judgement-bubble": "2026-12-16T03:01:37.858946+00:00",
     "ai_web:openai:https://openai.com/index/voyager": "2026-12-21T19:18:09.735567+00:00",
     "ai_web:zhipu:https://docs.z.ai/release-notes/new-released": "2026-12-12T12:53:00.787354+00:00",
@@ -221,6 +222,7 @@
     "ai_x:openaidevs:2134062999866581381": "2026-12-20T22:36:17.937224+00:00",
     "ai_x:openaidevs:2135080508904329337": "2026-12-21T19:18:09.735567+00:00",
     "ai_x:openaidevs:2135097340235219289": "2026-12-22T01:42:43.974185+00:00",
-    "ai_x:openaidevs:2135824420178682339": "2026-12-23T23:18:08.681641+00:00"
+    "ai_x:openaidevs:2135824420178682339": "2026-12-23T23:18:08.681641+00:00",
+    "ai_x:openaidevs:2135893530501685493": "2026-12-24T03:32:09.084509+00:00"
   }
 }
